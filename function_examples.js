@@ -32,7 +32,7 @@ console.log(x, y, z)
 //Ex. firstLetterRepeat("cake", 6) -->"ccccccake"
 
 function firstLetterRepeat(word, amount){
-  let firstLetter = word.at(0)
+  let firstLetter = word[0]
   let repeated = firstLetter.repeat(amount-1)
   return repeated + word
 }
